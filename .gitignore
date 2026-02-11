@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Sensitive SSH keys
+*.pem
+
+# Output and temporary data
+logs/
+analysis/
+input_vins/
+*.log
+*.csv
+*.txt
+
+# Build output
+KafkaAnalyser.exe
+
+# Debugging scripts
+debug_*.js
+find_*.js
+quick_test.js
+test_key.js
+
+# OS files
+.DS_Store
+Thumbs.db
